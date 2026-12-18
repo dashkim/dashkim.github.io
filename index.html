@@ -1,160 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashiell Kim's Personal Website</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
-
-        header .banner {
-            background-color: #d1e7dd;
-            color: #333;
-            text-align: left;
-            padding: 20px;
-            display: flex;
-            align-items: center;
-        }
-
-        header .banner .headshot {
-            width: 100px;
-            height: auto;
-            margin-right: 20px;
-            border-radius: 50%;
-        }
-
-        header .banner .header-text {
-            max-width: 70%;
-        }
-
-        header .banner h1 {
-            margin: 0;
-            font-size: 2.5em;
-        }
-
-        header .banner p {
-            margin: 0;
-            font-size: 1.2em;
-        }
-
-        main {
-            padding: 20px;
-        }
-
-        section {
-            margin-bottom: 40px;
-        }
-
-        section h2 {
-            border-bottom: 2px solid #d1e7dd;
-            padding-bottom: 10px;
-            margin-bottom: 20px;
-        }
-
-        section p, section ul {
-            margin: 0 0 10px;
-        }
-
-        section ul {
-            padding-left: 20px;
-        }
-
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 10px 0;
-            position: fixed;
-            width: 100%;
-            bottom: 0;
-        }
-
-        a {
-            color: #007bff;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashiell Kim — Data analyst</title>
+  <meta name="description" content="Dashiell Kim is a data analyst in Portland. Dual degrees in data science and computer science from the University of Oregon. He builds forecasts, models, and the interfaces around them.">
+  <meta name="theme-color" content="#10281f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dashiell Kim",
+    "jobTitle": "Data Analyst",
+    "email": "mailto:dashiellakim@gmail.com",
+    "url": "https://dashkim.github.io/",
+    "sameAs": ["https://github.com/dashkim"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Portland",
+      "addressRegion": "OR",
+      "addressCountry": "US"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Oregon"
+    }
+  }
+  </script>
 </head>
 <body>
-    <header>
-        <div class="banner">
-            <img src="headshot.png" alt="Dashiell Kim's Headshot" class="headshot">
-            <div class="header-text">
-                <h1>Dashiell Kim</h1>
-                <p>Computer Science and Data Science Major</p>
-            </div>
+  <a class="skip" href="#work">Skip to work</a>
+  <header class="nav">
+    <a class="nav-mark" href="#top">Dashiell Kim</a>
+    <nav class="nav-links" aria-label="Page">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <p class="kicker">Portland, Oregon</p>
+        <h1>Dashiell Kim</h1>
+        <p class="deck">Forecasts, models, and the page that explains them.</p>
+        <p class="lede">I’m a data analyst trained in machine learning, statistics, and computer science. At the University of Oregon I extended a climate model from U.S. data to the rest of the world, then started AboveDeck — a Pacific Northwest forecast for standing above the clouds. I want analyst work where the result has to be both rigorous and usable.</p>
+        <ul class="facts">
+          <li><strong>University of Oregon ’26</strong> Data science and computer science</li>
+          <li><strong>3.6 GPA</strong> Dean’s List</li>
+          <li><strong>Open to roles</strong> Data analyst · business analyst</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="button primary" href="https://github.com/dashkim" target="_blank" rel="noopener">GitHub</a>
+          <a class="button ghost" href="mailto:dashiellakim@gmail.com">Email</a>
         </div>
-    </header>
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hello! My name is Dashiell Kim. I am a computer science and data science major at the University of Oregon, with a minor in math.</p>
-            <p>I primarily focus on data science, looking to specialize in machine learning and statistical approaches for general data science use.</p>
-            <p>As a Junior, I'm looking forward to developing my skills and building a solid foundation for my studies.</p>
-        </section>
+      </div>
+      <figure class="figure">
+        <svg viewBox="0 0 640 420" role="img" aria-labelledby="figTitle figDesc">
+          <title id="figTitle">A ridge rising through a cloud layer</title>
+          <desc id="figDesc">Cross-section of a mountain peak sitting in clear air above a band of cloud. A dashed line marks the cloud base.</desc>
+          <rect class="sky" width="640" height="420"/>
+          <path class="land" d="M0 340C80 336 140 310 200 286c60-24 110-76 172-110 48 34 98 74 158 110 50 28 70 38 110 42v92H0z"/>
+          <path class="cloud" d="M0 228c90-22 160 6 250-6 90-12 150 16 230-4 50-8 110 2 160-8v78c-80 18-150-8-230 6-90 16-150-10-250 4C90 312 40 296 0 300z"/>
+          <path class="guide" d="M28 252h584"/>
+          <circle class="peak" cx="372" cy="176" r="6.5"/>
+          <text class="label" x="28" y="48">clear air</text>
+          <text class="label" x="28" y="198">cloud base</text>
+        </svg>
+        <figcaption>Elevation against the cloud base — the question AboveDeck answers.</figcaption>
+      </figure>
+    </div>
 
-        <section id="education">
-            <h2>Education</h2>
-            <p>University of Oregon</p>
-            <ul>
-                <li>Bachelor of Science: Domain in AI and Machine Learning</li>
-                <li>Bachelor of Science: Domain in Marketing Analytics</li>
-                <li>Minor: Numerical Analysis and Algorithms</li>
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Selected work</h2>
+          <span class="index">01</span>
+        </div>
+
+        <a class="featured" href="https://github.com/dashkim/AboveDeck" target="_blank" rel="noopener">
+          <div>
+            <p class="eyebrow">Independent · 2026</p>
+            <h3>AboveDeck</h3>
+            <p>A cloud-inversion forecast for hikers and photographers in Oregon and Washington. The map asks a narrower question than a weather app: where is the ridge likely to sit above the clouds? Peaks live in Postgres with PostGIS, scores come from Open-Meteo, and a nightly job keeps a three-day horizon fresh.</p>
+          </div>
+          <div class="featured-meta">
+            <ul class="tags">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>PostGIS</li>
+              <li>MapLibre</li>
             </ul>
-        </section>
+            <span class="go">View the repository</span>
+          </div>
+        </a>
 
-        <section id="experience">
-            <h2>Experience</h2>
-            <p>Private Tutor</p>
-            <ul>
-                <li>Motivated students towards learning and studying to build self-confidence and reduce anxiety of failure in writing and math</li>
-                <li>Coached students on study tips and strategies, leading to an increase in exam scores and letter grades</li>
-                <li>Encouraged communication and collaborations with educators, fostering professional relationships between clients and mentors</li>
-                <li>Guided children with daily homework by uncovering and removing obstacles to success</li>
-                <li>Facilitated group learning sessions to build a collaborative learning environment and reduce individual performance anxiety in writing and math</li>
-                <li>Developed and implemented study workshops that significantly boosted exam scores and overall academic performance</li>
+        <div class="project-grid">
+          <article class="card">
+            <p class="eyebrow">Visualization</p>
+            <h3><a href="https://github.com/dashkim/clouds" target="_blank" rel="noopener">Cloud inversion, on film</a></h3>
+            <p>A short film from ICON and ERA5 data: twenty minutes of cloud cover, wind over the German Alps, then a model set beside the observations. VTK for the pictures. Ridge regression and a CNN for the comparison.</p>
+            <ul class="tag-row">
+              <li>Python</li>
+              <li>VTK</li>
+              <li>ERA5</li>
             </ul>
-        </section>
+            <p class="card-links">
+              <a href="https://github.com/dashkim/clouds" target="_blank" rel="noopener">Repository</a>
+              <a href="https://youtu.be/8TlPONBAZ5A" target="_blank" rel="noopener">Watch the film</a>
+            </p>
+          </article>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <ul>
-                <li>Brevets: Full-Stack Development Project with Database implementation</li>
-                <li>Spotify: Personalized Spotify Data Analysis with Data Training</li>
-                <li>Market Segmentation Analysis: Data Organization and Analysis for segmentation purposes. Using PCA and Euclidean Distance to define potential markets</li>
-                <li>Virtual Machine Development: Built a comprehensive virtual machine including a CPU, assembler, and compiler for a higher-level programming language, demonstrating proficiency in low-level programming and system architecture</li>
-                <li>Predictive Modeling: Created predictive models to simulate disease spread and conducted Monte Carlo simulations, showcasing skills in statistical analysis and data science techniques</li>
-                <li>Algorithm Solutions: Designed and implemented algorithms for solving Sudoku puzzles and array sorting, highlighting problem-solving abilities and algorithmic knowledge</li>
-                <li>Full Stack Development: Completed a full stack development project implementing MongoDB and Flask, demonstrating capabilities in web development, backend and frontend integration, and database management</li>
+          <article class="card">
+            <p class="eyebrow">Numerical methods</p>
+            <h3><a href="https://github.com/dashkim/Julia_models" target="_blank" rel="noopener">Solvers, measured</a></h3>
+            <p>Julia models on a public chest X-ray set and a tabular student dataset. The experiment is the optimizer: conjugate gradient against other solvers, scored on fit time, error, condition number, and accuracy — not just a final percentage.</p>
+            <ul class="tag-row">
+              <li>Julia</li>
+              <li>CNN</li>
+              <li>Optimization</li>
             </ul>
-        </section>
+            <p class="card-links"><a href="https://github.com/dashkim/Julia_models" target="_blank" rel="noopener">Repository</a></p>
+          </article>
 
-        <section id="skills">
-            <h2>Skills</h2>
-            <ul>
-                <li>Programming Languages: Python, Java, C, C++, HTML</li>
-                <li>Tools and Technologies: Docker, Git, MongoDB, Flask</li>
-                <li>Proficient in Microsoft Word, PowerPoint, and Excel</li>
-                <li>Familiarity with Linux-based operating systems and command line programming, as well as a variety of coding libraries</li>
-                <li>Strong communication and public speaking skills</li>
+          <article class="card">
+            <p class="eyebrow">Product</p>
+            <h3><a href="https://github.com/dashkim/spotify" target="_blank" rel="noopener">Wrapped, any month</a></h3>
+            <p>A year-round reading of personal Spotify history. Jupyter for the listening analysis. Flask, HTML, and Docker for a small site of songs, artists, and genres that does not wait for December.</p>
+            <ul class="tag-row">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>Docker</li>
             </ul>
-        </section>
+            <p class="card-links"><a href="https://github.com/dashkim/spotify" target="_blank" rel="noopener">Repository</a></p>
+          </article>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: <a href="mailto:dashiellakim@gmail.com">dashiellakim@gmail.com</a></p>
-            <p>GitHub: <a href="https://github.com/dashkim" target="_blank">Dashkim</a></p>
-        </section>
-    </main>
+          <article class="card">
+            <p class="eyebrow">Analytics</p>
+            <h3><a href="https://github.com/dashkim/Market-Segmentation-Analytics" target="_blank" rel="noopener">Counties, segmented</a></h3>
+            <p>Market segments from census demographics and IRS migration. The aim is a county you can describe — who lives there, who left, and which profiles sit near each other after clustering and PCA.</p>
+            <ul class="tag-row">
+              <li>Python</li>
+              <li>Census</li>
+              <li>Clustering</li>
+            </ul>
+            <p class="card-links"><a href="https://github.com/dashkim/Market-Segmentation-Analytics" target="_blank" rel="noopener">Repository</a></p>
+          </article>
+        </div>
+
+        <p class="also">Coursework on GitHub: <a href="https://github.com/dashkim/project-6" target="_blank" rel="noopener">Brevets</a>, a MongoDB and Flask service for randonneur checkpoints, and a <a href="https://github.com/dashkim/ComputerVisualizationProject" target="_blank" rel="noopener">C++ and Python visualization project</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Experience</h2>
+          <span class="index">02</span>
+        </div>
+        <ol class="roles">
+          <li class="role">
+            <p class="when">Mar 2025 — Jun 2025<br>Eugene, Oregon</p>
+            <div>
+              <h3>Deep learning research assistant</h3>
+              <p class="org">University of Oregon</p>
+              <p>Took an existing machine learning model from U.S. climatology to a global one. New regions did not require a retrain: the work was choosing variables, cleaning large meteorological sets, and adapting them to the model already in place. I wrote the Python and the charts the professor and the group used to read the result.</p>
+            </div>
+          </li>
+          <li class="role">
+            <p class="when">Jun 2024 — Sep 2024<br>Lake Oswego, Oregon</p>
+            <div>
+              <h3>Legal assistant</h3>
+              <p class="org">Jennifer Martin Esq.</p>
+              <p>Supported a tax and estate practice while it absorbed another firm’s files. Reviewed planning documents, kept client records in order, and worked through the administrative load with little supervision. Word, Excel, Google Docs, Zoom, and Teams.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="background">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Background</h2>
+          <span class="index">03</span>
+        </div>
+        <div class="split">
+          <div>
+            <p class="kicker">Education</p>
+            <p class="school">University of Oregon, Eugene</p>
+            <p class="credential"><strong>B.S. Data Science, Data Analytics</strong> June 2026</p>
+            <p class="credential"><strong>B.S. Computer Science</strong> June 2026</p>
+            <p class="credential"><strong>Minor, Mathematics</strong></p>
+            <p class="credential"><strong>Minor, Business Administration</strong></p>
+            <p class="note">Dean’s List. GPA 3.6. Academic work across artificial intelligence, machine learning, and marketing analytics, with enough math to stay close to the model rather than only the dashboard.</p>
+          </div>
+          <div>
+            <p class="kicker">Tools</p>
+            <ul class="skill-groups">
+              <li><span>Languages</span> Python, SQL, Julia, Java, C, C++, HTML, JavaScript</li>
+              <li><span>Analysis</span> Jupyter, Excel, regression, neural nets, data visualization, HPC</li>
+              <li><span>Building</span> Git, Docker, Flask, FastAPI, MongoDB, Postgres</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <p class="kicker">Contact</p>
+      <a class="email" href="mailto:dashiellakim@gmail.com">dashiellakim@gmail.com</a>
+      <p>Portland, Oregon. Data analyst and business analyst roles, especially where machine learning has to survive contact with a real user.</p>
+      <p><a href="https://github.com/dashkim" target="_blank" rel="noopener">github.com/dashkim</a></p>
+      <p class="fine">University of Oregon, June 2026.</p>
+    </div>
+  </footer>
 </body>
 </html>
